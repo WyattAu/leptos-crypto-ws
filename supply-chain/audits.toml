@@ -1,11 +1,21 @@
 
 # cargo-vet audits file
 
+[[audits.form_urlencoded]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.2.3"
+
 [[audits.leptos-crypto-ws]]
 who = "WyattAu <wyatt_au@protonmail.com>"
 criteria = "safe-to-deploy"
 version = "0.1.1"
 notes = "fleet serde lock refresh (RS3)"
+
+[[audits.pin-project-lite]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.2.19"
 
 [[audits.serde]]
 who = "WyattAu <wyatt_au@protonmail.com>"
@@ -30,3 +40,13 @@ who = "WyattAu <wyatt_au@protonmail.com>"
 criteria = "safe-to-deploy"
 version = "1.0.157"
 notes = "fleet serde lock refresh (RS3)"
+
+[[audits.url]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "2.5.9"
+
+[[audits.yoke-derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.8.4"
